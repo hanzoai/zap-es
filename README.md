@@ -1,5 +1,7 @@
 # zap-es — ARCHIVED
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zap-es&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zap-es&ref=main&action=edit)
+
 > **This package is archived.** Its source has been absorbed into
 > **[`@zap-proto/zap`](https://github.com/zap-proto/ts) v2.0** — the ZAP
 > foundation layer (ZAP codec + Level-4 RPC + compiler).
